@@ -1,6 +1,6 @@
 # 职能沟通翻译助手（agents-translate）
 
-**线上地址：** [communicate.singulay.online](https://communicate.singulay.online/)
+**线上地址：** [translate.twin-ai.online](https://translate.twin-ai.online/)
 
 在企业协作中，产品经理（PM）与开发工程师（DEV）常因表达视角不同而产生理解偏差。本项目通过 AI 大模型实现双向翻译，让需求与技术方案都能以对方能直接使用的结构化语言呈现。
 
@@ -98,8 +98,8 @@ Cloudflare Pages (前端)  →  Cloudflare Workers (后端 API)  →  OpenAI API
 
 | 服务     | 平台               | 地址                                                                |
 | -------- | ------------------ | ------------------------------------------------------------------- |
-| 前端     | Cloudflare Pages   | [communicate.singulay.online](https://communicate.singulay.online/) |
-| 后端 API | Cloudflare Workers | agents-translate-api.rowlandw3ai.shop                               |
+| 前端     | Cloudflare Pages   | [translate.twin-ai.online](https://translate.twin-ai.online/) |
+| 后端 API | Cloudflare Workers | translate-api.twin-ai.online                               |
 
 ### 部署前端（Cloudflare Pages）
 
